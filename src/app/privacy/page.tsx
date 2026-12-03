@@ -64,10 +64,18 @@ export default function Privacy() {
                 notice about it. It doesn't say who the other person was or why.
             </p>
             <p>
+                <strong>Voice notes.</strong> Once chat is open, you can send voice notes of up to 60
+                seconds. We keep the recording, its length and a text transcript of it, and whether
+                you've turned voice notes on or off. The transcript is made on your phone by Apple's
+                on-device speech recognition, so your audio isn't sent anywhere to be transcribed.
+            </p>
+            <p>
                 <strong>Your device.</strong> A push notification token, so we can tell you when your
                 match arrives or it's your turn. Crash reports too, but only if you've chosen to share
                 analytics with app developers in iOS Settings. They don't include your messages or
-                photos. The app doesn't use an analytics service.
+                photos. The app doesn't use an analytics service. The app asks for microphone and
+                speech recognition access only when you first tap the mic to record a voice note,
+                and records only while you're recording one.
             </p>
 
             <h2>How we use it</h2>
@@ -122,11 +130,13 @@ export default function Privacy() {
             <p>
                 <strong>Checking content.</strong> Answers, messages, bios and profile answers are
                 checked before they're shown. Each one is sent as you wrote it, so a message with
-                contact details in it is sent with them. Each profile photo is also sent once to be
+                contact details in it is sent with them. For a voice note, the transcript is checked
+                like a message, and the audio itself isn't sent. Each profile photo is also sent once to be
                 checked,
                 as the image alone with no name or other identifier attached. Some content is
                 reviewed by a person on our team, for example when the automated check can't decide
-                or when someone reports it.
+                or when someone reports it. A person on our team listens to a voice note that
+                someone reports or the automated check flags.
             </p>
             <p>
                 Anthropic processes this data for us under contract and does not use it to train
@@ -176,6 +186,14 @@ export default function Privacy() {
             </p>
             <ul>
                 <li>
+                    Voice notes: we delete a note's audio as soon as neither of you can see it any
+                    more, for example when the connection ends. If someone has reported that
+                    connection, we keep its audio until we've closed the report, then delete it 1 year
+                    after closing, like the report. Transcripts are kept as long as chat messages.
+                    Deleting your account deletes your voice notes, except audio that an open report
+                    still needs.
+                </li>
+                <li>
                     Suggested pairings are deleted at the drop, or with your account, and within 7
                     days if a drop fails.
                 </li>
@@ -202,7 +220,9 @@ export default function Privacy() {
             <p>
                 You can ask to see, correct, export or delete your data, or object to how we use it.
                 Most of this you can do in the app: edit your profile, pause your account, or delete
-                it from Profile, Settings. For anything else, email{" "}
+                it from Profile, Settings. You can turn voice notes off in a chat's ⋯ menu or in
+                Settings, which turns them off for both of you without saying who did it (notes already
+                sent stay), and turn off microphone or speech recognition access in iOS Settings. For anything else, email{" "}
                 <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and we'll reply within a month.
             </p>
             <p>
