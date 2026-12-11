@@ -136,7 +136,7 @@ export default function Privacy() {
                 as the image alone with no name or other identifier attached. Some content is
                 reviewed by a person on our team, for example when the automated check can't decide
                 or when someone reports it. A person on our team listens to a voice note that
-                someone reports or the automated check flags.
+                someone reports or the automated check flags, if we haven't deleted its audio yet.
             </p>
             <p>
                 Anthropic processes this data for us under contract and does not use it to train
@@ -186,12 +186,12 @@ export default function Privacy() {
             </p>
             <ul>
                 <li>
-                    Voice notes: we delete a note's audio as soon as neither of you can see it any
+                    Voice notes: we delete a note's audio soon after neither of you can see it any
                     more, for example when the connection ends. If someone has reported that
                     connection, we keep its audio until we've closed the report, then delete it 1 year
                     after closing, like the report. Transcripts are kept as long as chat messages.
-                    Deleting your account deletes your voice notes, except audio that an open report
-                    still needs.
+                    Deleting your account deletes your voice notes, and the ones other people sent you,
+                    even if someone has reported the connection.
                 </li>
                 <li>
                     Suggested pairings are deleted at the drop, or with your account, and within 7
